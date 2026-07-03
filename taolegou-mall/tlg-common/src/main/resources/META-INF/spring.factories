@@ -1,0 +1,3 @@
+org.springframework.boot.autoconfigure.EnableAutoConfiguration=\
+  com.taolegou.common.config.MyBatisConfig,\
+  com.taolegou.common.config.JsonConfig

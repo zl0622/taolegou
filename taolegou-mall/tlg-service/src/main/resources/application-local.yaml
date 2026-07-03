@@ -1,0 +1,15 @@
+hm:
+  db:
+    host: 192.168.137.128 # 修改为你自己的虚拟机IP地址
+    pw: 123 # 修改为docker中的MySQL密码
+
+  auth:
+    excludePaths:
+      - /search/**
+      - /users/login
+      - /items/**
+      - /hi
+      - /doc.html/**
+      - /webjars/**
+      - /v2/api-docs/**
+      - /swagger-resources/**

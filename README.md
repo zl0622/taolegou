@@ -27,7 +27,6 @@
 - 支付流程
 - 地址管理
 
-## 项目亮点
 
 ### 微服务拆分策略
 - 从 Spring Boot 单体起步快速验证核心链路，后按业务域拆分为 user、item、order 三个微服务
@@ -94,6 +93,3 @@ mvn clean package -DskipTests
 # 详细配置见 tlg-service 下的 Dockerfile
 `
 
-## 项目状态
-
-该项目为个人学习实践项目，电商核心链路（商品、购物车、订单、支付）已实现并经过功能验证。
